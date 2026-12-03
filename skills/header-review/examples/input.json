@@ -1,0 +1,12 @@
+{
+  "schema": [
+    "strict-transport-security",
+    "content-security-policy",
+    "x-content-type-options",
+    "referrer-policy"
+  ],
+  "used": [
+    "strict-transport-security",
+    "content-security-policy"
+  ]
+}
